@@ -1,0 +1,28 @@
+# 연세탑 재개발·재건축 상속증여 세금노트
+
+> 조합원입주권·분양권·정비구역 부동산의 상속세·증여세·양도세를 하선영 공인회계사·세무사가 법령 근거로 정리합니다
+
+저자: 하선영 공인회계사·세무사 (연세탑세무회계사무소 대표 · 공인회계사 · 세무사). 재개발·재건축 정비사업 부동산(조합원입주권·분양권·정비구역 안의 주택과 토지)의 상속세·증여세·양도소득세를 중점적으로 다루는 공인회계사·세무사입니다. 모든 글은 상속세 및 증여세법·소득세법·지방세법·도시정비법의 현행 조문을 직접 확인한 뒤 조문 번호와 법령 기준일을 함께 적습니다.
+
+모든 글은 '핵심 답변 → 본문 → 자주 묻는 질문 → 근거 법령' 순서이며, 글마다 법령 기준일을 표기합니다. 각 글은 같은 주소 뒤에 index.md 를 붙이면 마크다운 원문으로 볼 수 있습니다.
+
+## 저자·사무소
+- [하선영 공인회계사·세무사 소개](https://fasun123-cpu.github.io/about/): 자격, 다루는 분야, 연락처
+- [용어사전](https://fasun123-cpu.github.io/glossary/): 재개발·재건축 세금 용어 15개의 법령 정의
+
+## 주제별 가이드
+- [입주권·분양권 상속](https://fasun123-cpu.github.io/topics/inherit-right/): 상속받은 조합원입주권·분양권의 상속세 평가와 이후 1세대 1주택 비과세·양도세
+- [입주권·재건축주택 증여](https://fasun123-cpu.github.io/topics/gift-right/): 관리처분 전후 증여 타이밍, 부담부증여, 증여 취득세, 증여 후 양도 이월과세
+- [정비구역 부동산 평가](https://fasun123-cpu.github.io/topics/valuation/): 재개발·재건축 부동산의 시가·감정가액·매매사례가액·기준시가 평가 원칙
+- [분담금·청산금·이주비](https://fasun123-cpu.github.io/topics/contribution/): 추가분담금 대납 증여, 청산금 수령 양도세, 현금청산, 이주비 대출 승계
+- [상속·증여 후 양도세](https://fasun123-cpu.github.io/topics/transfer-tax/): 상속주택·입주권 특례, 대체주택 비과세, 장기보유특별공제, 다주택 판정
+- [상속세 신고·공제](https://fasun123-cpu.github.io/topics/inheritance-basics/): 상속공제, 동거주택상속공제, 배우자공제, 사전증여 합산, 신고·납부·연부연납
+- [가족 간 자금·자금출처](https://fasun123-cpu.github.io/topics/family-funds/): 부모 자금으로 분담금·잔금 납부, 차용증, 자금출처조사, 가족 간 매매
+- [취득세·재건축 부담금](https://fasun123-cpu.github.io/topics/acquisition-burden/): 상속·증여 취득세, 원시취득 취득세, 재건축초과이익 부담금과 상속·증여
+
+## 글 목록
+- [재개발 조합원입주권을 상속받으면 상속세는 어떻게 계산하나요?](https://fasun123-cpu.github.io/posts/inherited-membership-right-inheritance-tax/index.md): 상속받은 조합원입주권은 상속개시일 전후 6개월 안의 매매사례가액·감정가액이 있으면 그 시가로, 없으면 조합원권리가액+납입한 계약금·중도금+프리미엄으로 평가합니다. 계산 예시와 신고 시 주의점을 조문과 함께 정리했습니다.
+
+## Optional
+- [전체 본문 모음](https://fasun123-cpu.github.io/llms-full.txt)
+- [RSS](https://fasun123-cpu.github.io/rss.xml)
