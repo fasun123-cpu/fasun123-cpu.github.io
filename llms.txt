@@ -21,6 +21,7 @@
 - [취득세·재건축 부담금](https://fasun123-cpu.github.io/topics/acquisition-burden/): 상속·증여 취득세, 원시취득 취득세, 재건축초과이익 부담금과 상속·증여
 
 ## 글 목록
+- [상속받은 조합원입주권도 1세대 1주택 비과세를 받을 수 있나요?](https://fasun123-cpu.github.io/posts/inherited-membership-right-one-house-exemption/index.md): 상속받은 조합원입주권은 무엇을 파느냐에 따라 비과세 판단이 갈립니다. 입주권 자체 양도(소득세법 제89조제1항제4호), 상속 입주권과 일반주택을 함께 가진 경우(시행령 제156조의2제6항)의 요건을 조문으로 정리했습니다.
 - [부모님이 재건축 추가분담금을 대신 내주면 증여세가 나오나요?](https://fasun123-cpu.github.io/posts/parents-paying-reconstruction-contribution-gift-tax/index.md): 자녀 명의 조합원입주권의 추가분담금을 부모가 대신 내면 증여세 과세대상입니다. 직접 대납과 계좌 이체의 차이, 공제 5천만원, 신고기한, 빌려주는 경우의 4.6% 이자 기준까지 조문으로 정리했습니다.
 - [재건축 아파트 자녀 증여는 관리처분인가 전과 후 중 언제가 유리한가요?](https://fasun123-cpu.github.io/posts/reconstruction-apartment-gift-timing/index.md): 재건축 아파트를 자녀에게 증여할 때 관리처분인가 전에는 '주택', 후에는 '조합원입주권'을 주는 것이 됩니다. 증여세 평가, 취득세 중과, 조합원 지위, 나중의 양도세까지 시점별 차이를 조문으로 정리했습니다.
 - [재개발 조합원입주권을 상속받으면 상속세는 어떻게 계산하나요?](https://fasun123-cpu.github.io/posts/inherited-membership-right-inheritance-tax/index.md): 상속받은 조합원입주권은 상속개시일 전후 6개월 안의 매매사례가액·감정가액이 있으면 그 시가로, 없으면 조합원권리가액+납입한 계약금·중도금+프리미엄으로 평가합니다. 계산 예시와 신고 시 주의점을 조문과 함께 정리했습니다.
