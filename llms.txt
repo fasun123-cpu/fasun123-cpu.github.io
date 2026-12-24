@@ -21,6 +21,7 @@
 - [취득세·재건축 부담금](https://fasun123-cpu.github.io/topics/acquisition-burden/): 상속·증여 취득세, 원시취득 취득세, 재건축초과이익 부담금과 상속·증여
 
 ## 글 목록
+- [부모 돈으로 재건축 잔금을 치르면 자금출처조사에서 어떻게 소명하나요?](https://fasun123-cpu.github.io/posts/reconstruction-balance-parents-money-fund-source/index.md): 재건축 잔금을 부모 돈으로 치렀다면 그 돈이 증여인지 차입인지부터 정하고 증빙을 맞춰야 합니다. 입증 못 한 금액이 취득가액의 20%와 2억원 중 적은 금액 이상이면 증여로 추정되는 구조(상증법 제45조, 시행령 제34조)와 소명 자료를 정리했습니다.
 - [재개발 기간에 산 대체주택을 팔 때 비과세 요건은 무엇인가요?](https://fasun123-cpu.github.io/posts/replacement-house-tax-exemption-redevelopment/index.md): 재개발·재건축 공사 기간에 살려고 산 대체주택은 사업시행인가일 이후 취득·1년 이상 거주, 신축 완성 후 3년 안에 세대전원 이사·1년 거주, 완성 전이나 완성 후 3년 안 양도라는 세 요건을 갖추면 2년 보유 없이도 비과세됩니다. 조문과 기획재정부·국세청 해석으로 정리했습니다.
 - [재개발 청산금을 돌려받으면 양도소득세를 내야 하나요?](https://fasun123-cpu.github.io/posts/redevelopment-settlement-money-capital-gains-tax/index.md): 권리가액이 분양가보다 커서 조합에서 돌려받는 청산금은 종전 부동산 일부를 판 것으로 보아 양도소득세 대상입니다. 양도시기(이전고시일 다음 날), 양도차익 계산식, 1세대 1주택 비과세 판단, 신고기한을 조문과 국세청 해석으로 정리했습니다.
 - [재건축 중인 집도 동거주택 상속공제를 받을 수 있나요?](https://fasun123-cpu.github.io/posts/cohabitation-house-deduction-reconstruction/index.md): 재건축·재개발로 집이 헐리고 조합원입주권만 남은 상태에서 상속이 시작돼도 동거주택 상속공제(최대 6억원)를 받을 수 있는 조건과, 공사기간 동거 계산, 1+1 입주권·대체주택처럼 공제가 막히는 경우를 조문과 해석례로 정리했습니다.
