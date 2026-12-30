@@ -21,6 +21,7 @@
 - [취득세·재건축 부담금](https://fasun123-cpu.github.io/topics/acquisition-burden/): 상속·증여 취득세, 원시취득 취득세, 재건축초과이익 부담금과 상속·증여
 
 ## 글 목록
+- [주택 1채와 입주권 1개가 있을 때 3년 안에 팔면 비과세인가요?](https://fasun123-cpu.github.io/posts/house-and-membership-right-temporary-two-houses/index.md): 주택 1채와 조합원입주권 1개를 가진 1세대가 3년 안에 팔 때 비과세가 되는 두 가지 길(종전주택을 파는 경우·입주권을 파는 경우), 1년 요건, 3년이 지났을 때의 실거주 요건, 12억원 기준과 특례적용신고서를 조문으로 정리했습니다.
 - [재개발·재건축 현금청산을 받으면 양도세 비과세나 감면이 되나요?](https://fasun123-cpu.github.io/posts/cash-settlement-capital-gains-tax-reduction/index.md): 분양신청을 하지 않고 현금청산을 받으면 종전 집을 판 것으로 보아 양도세를 계산합니다. 1세대 1주택 비과세, 조세특례제한법 제77조 감면 15%(2028년 말까지 연장), 2년 보유 기준일, 감면 한도와 농어촌특별세를 조문과 국세청 해석으로 정리했습니다.
 - [형제가 재건축 입주권을 공동상속하면 분양과 세금은 어떻게 되나요?](https://fasun123-cpu.github.io/posts/co-inherited-membership-right-siblings/index.md): 형제가 재건축 조합원입주권을 공동상속하면 대표 1명이 조합원이 되고 새 아파트는 1채만 공유로 받습니다. 상속세 분담과 연대납부, 신고기한 뒤 재분할 증여세, 양도세 소유자 판정을 조문과 가상의 예로 정리했습니다.
 - [재건축 아파트가 있을 때 배우자상속공제를 가장 크게 받으려면?](https://fasun123-cpu.github.io/posts/spouse-inheritance-deduction-reconstruction/index.md): 재건축 아파트나 조합원입주권이 있는 상속에서 배우자상속공제는 배우자가 실제로 받은 금액만큼, 법정상속분 한도와 30억원 안에서 공제됩니다. 한도 계산, 분할기한 9개월, 입주권 평가액과 2차 상속까지 가상의 예로 정리했습니다.
